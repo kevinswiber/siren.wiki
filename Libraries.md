@@ -1,0 +1,18 @@
+## Java
+* Siren4J - https://code.google.com/p/siren4j/ - Serializer
+* HalBuilder Siren Extension - https://github.com/HalBuilder/halbuilder-siren - Parser / Serializer
+
+## Node.js
+* siren - https://github.com/kevinswiber/node-siren - Client
+* siren-writer - https://github.com/dominicbarnes/node-siren-writer - Serializer
+
+## PHP
+* Level3 Resource - https://github.com/level3php/resource - Parser / Serializer
+
+## iOS
+* SHMKit - https://github.com/mdobson/SHMKit - Parser
+* Representor (Swift) - https://github.com/the-hypermedia-project/representor-swift - Parser / Serializer
+* LPMSirenKit - https://github.com/lonelyplanet/lpm-sirenkit-ios - Client
+* Hyperdrive - https://github.com/the-hypermedia-project/Hyperdrive - Client
+
+
