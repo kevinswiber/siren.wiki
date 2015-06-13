@@ -25,3 +25,6 @@
 * HyperResource - https://github.com/gamache/hyperresource - Client
 * Oat - https://github.com/ismasan/oat - Serializer
 * rspec-siren - https://github.com/neerfri/rspec-siren - Test Helper
+
+## Python
+* siren-client - https://github.com/lonelyplanet/siren-client-python - Client
