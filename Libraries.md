@@ -7,6 +7,7 @@
 ## Java
 * Siren4J - https://code.google.com/p/siren4j/ - Serializer
 * HalBuilder Siren Extension - https://github.com/HalBuilder/halbuilder-siren - Parser / Serializer
+* SirenJeeni - https://github.com/adam-jeeni/siren-jeeni - Serializer
 
 ## Node.js
 * siren - https://github.com/kevinswiber/node-siren - Client
