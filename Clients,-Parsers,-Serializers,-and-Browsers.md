@@ -17,6 +17,9 @@
 ## JavaScript
 * Backbone.Siren - https://github.com/kiva/backbone.siren - Client
 
+## Scala
+* siren-scala https://github.com/yetu/siren-scala - Serializer
+
 ## PHP
 * Level3 Resource - https://github.com/level3php/resource - Parser / Serializer
 * Hyperspan - https://github.com/vlucas/hyperspan - Serializer
