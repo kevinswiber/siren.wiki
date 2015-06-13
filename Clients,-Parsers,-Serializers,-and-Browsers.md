@@ -10,7 +10,7 @@
 * SirenJeeni - https://github.com/adam-jeeni/siren-jeeni - Serializer
 
 ## C&#35;
-NHateoas - https://github.com/yury-sannikov/NHateoas - Serializer
+* NHateoas - https://github.com/yury-sannikov/NHateoas - Serializer
 
 ## Node.js
 * siren - https://github.com/kevinswiber/node-siren - Client
