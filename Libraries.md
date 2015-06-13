@@ -5,12 +5,17 @@
 ## Node.js
 * siren - https://github.com/kevinswiber/node-siren - Client
 * siren-writer - https://github.com/dominicbarnes/node-siren-writer - Serializer
+* achelous - https://github.com/DarcInc/achelous - Serializer
 
 ## JavaScript
 * Backbone.Siren - https://github.com/kiva/backbone.siren - Client
 
 ## PHP
 * Level3 Resource - https://github.com/level3php/resource - Parser / Serializer
+* Hyperspan - https://github.com/vlucas/hyperspan - Serializer
+
+## Ruby
+* HyperResource - https://github.com/gamache/hyperresource - Client
 
 ## iOS
 * SHMKit - https://github.com/mdobson/SHMKit - Parser
