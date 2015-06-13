@@ -24,4 +24,4 @@
 ## Ruby
 * HyperResource - https://github.com/gamache/hyperresource - Client
 * Oat - https://github.com/ismasan/oat - Serializer
-
+* rspec-siren - https://github.com/neerfri/rspec-siren - Test Helper
