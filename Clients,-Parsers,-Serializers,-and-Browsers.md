@@ -30,6 +30,6 @@
 * siren-client - https://github.com/lonelyplanet/siren-client-python - Client
 
 ## Web Browsers
-* Kevin Swiber's Siren Browser Source - https://github.com/kevinswiber/siren-api-browser
-* Wurl's Siren Browser Source - https://github.com/wurlinc/siren-browser
-* Applicaster's Siren Browser Source - https://github.com/applicaster/siren-browser
+* Kevin Swiber's Siren Browser - https://github.com/kevinswiber/siren-api-browser
+* Wurl's Siren Browser - https://github.com/wurlinc/siren-browser
+* Applicaster's Siren Browser - https://github.com/applicaster/siren-browser
