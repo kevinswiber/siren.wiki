@@ -9,6 +9,9 @@
 * HalBuilder Siren Extension - https://github.com/HalBuilder/halbuilder-siren - Parser / Serializer
 * SirenJeeni - https://github.com/adam-jeeni/siren-jeeni - Serializer
 
+## C#
+NHateoas - https://github.com/yury-sannikov/NHateoas - Serializer
+
 ## Node.js
 * siren - https://github.com/kevinswiber/node-siren - Client
 * siren-writer - https://github.com/dominicbarnes/node-siren-writer - Serializer
@@ -16,6 +19,7 @@
 
 ## JavaScript
 * Backbone.Siren - https://github.com/kiva/backbone.siren - Client
+* AngularHypermedia - https://github.com/yury-sannikov/AngularHypermedia - Client
 
 ## Scala
 * siren-scala https://github.com/yetu/siren-scala - Serializer
