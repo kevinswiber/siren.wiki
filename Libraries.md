@@ -1,3 +1,9 @@
+## iOS
+* SHMKit - https://github.com/mdobson/SHMKit - Parser
+* Representor (Swift) - https://github.com/the-hypermedia-project/representor-swift - Parser / Serializer
+* LPMSirenKit - https://github.com/lonelyplanet/lpm-sirenkit-ios - Client
+* Hyperdrive - https://github.com/the-hypermedia-project/Hyperdrive - Client
+
 ## Java
 * Siren4J - https://code.google.com/p/siren4j/ - Serializer
 * HalBuilder Siren Extension - https://github.com/HalBuilder/halbuilder-siren - Parser / Serializer
@@ -16,11 +22,4 @@
 
 ## Ruby
 * HyperResource - https://github.com/gamache/hyperresource - Client
-
-## iOS
-* SHMKit - https://github.com/mdobson/SHMKit - Parser
-* Representor (Swift) - https://github.com/the-hypermedia-project/representor-swift - Parser / Serializer
-* LPMSirenKit - https://github.com/lonelyplanet/lpm-sirenkit-ios - Client
-* Hyperdrive - https://github.com/the-hypermedia-project/Hyperdrive - Client
-
 
