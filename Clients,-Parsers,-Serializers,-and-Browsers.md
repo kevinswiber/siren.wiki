@@ -9,7 +9,7 @@
 * HalBuilder Siren Extension - https://github.com/HalBuilder/halbuilder-siren - Parser / Serializer
 * SirenJeeni - https://github.com/adam-jeeni/siren-jeeni - Serializer
 
-## C\#
+## C&#35;
 NHateoas - https://github.com/yury-sannikov/NHateoas - Serializer
 
 ## Node.js
