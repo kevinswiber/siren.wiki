@@ -1,5 +1,5 @@
 ## iOS
-* SHMKit - https://github.com/mdobson/SHMKit - Parser
+* SHMKit - https://github.com/mdobson/SHMKit - Client
 * Representor (Swift) - https://github.com/the-hypermedia-project/representor-swift - Parser / Serializer
 * LPMSirenKit - https://github.com/lonelyplanet/lpm-sirenkit-ios - Client
 * Hyperdrive - https://github.com/the-hypermedia-project/Hyperdrive - Client
