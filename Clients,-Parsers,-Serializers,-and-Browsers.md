@@ -20,6 +20,7 @@
 ## JavaScript
 * Backbone.Siren - https://github.com/kiva/backbone.siren - Client
 * AngularHypermedia - https://github.com/yury-sannikov/AngularHypermedia - Client
+* angular-hy-res - https://github.com/petejohanson/angular-hy-res - Client
 
 ## Scala
 * siren-scala https://github.com/yetu/siren-scala - Serializer
