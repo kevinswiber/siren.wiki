@@ -37,6 +37,8 @@
 
 ## Python
 * siren-client - https://github.com/lonelyplanet/siren-client-python - Client
+* pypermedia - https://github.com/vertical-knowledge/pypermedia - Client
+* ripozo - https://github.com/vertical-knowledge/ripozo - REST framework with native support
 
 ## Web Browsers
 * Kevin Swiber's Siren Browser - https://github.com/kevinswiber/siren-api-browser
