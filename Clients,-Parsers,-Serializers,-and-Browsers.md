@@ -11,6 +11,7 @@
 
 ## C&#35;
 * NHateoas - https://github.com/yury-sannikov/NHateoas - Serializer
+* Nancy.Sirex - https://github.com/jchannon/Nancy.Siren - Serializer
 
 ## Node.js
 * siren - https://github.com/kevinswiber/node-siren - Client
