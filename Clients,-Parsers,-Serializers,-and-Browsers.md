@@ -32,9 +32,10 @@
 * SirenPHP - https://github.com/jefersondaniel/sirenphp - Serializer
 
 ## Ruby
-* HyperResource - https://github.com/gamache/hyperresource - Client
+* siren_client - https://github.com/cha55son/siren_client
 * Oat - https://github.com/ismasan/oat - Serializer
 * rspec-siren - https://github.com/neerfri/rspec-siren - Test Helper
+* HyperResource - https://github.com/gamache/hyperresource/tree/siren - Client (Note: Only available in siren branch)
 
 ## Python
 * siren-client - https://github.com/lonelyplanet/siren-client-python - Client
