@@ -15,6 +15,7 @@
 
 ## Node.js
 * siren - https://github.com/kevinswiber/node-siren - Client
+* super-siren - https://github.com/JChapman202/super-siren - Client
 * siren-writer - https://github.com/dominicbarnes/node-siren-writer - Serializer
 * achelous - https://github.com/DarcInc/achelous - Serializer
 
