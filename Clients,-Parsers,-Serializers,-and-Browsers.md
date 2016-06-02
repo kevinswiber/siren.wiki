@@ -9,6 +9,7 @@
 * HalBuilder Siren Extension - https://github.com/HalBuilder/halbuilder-siren - Parser / Serializer
 * SirenJeeni - https://github.com/adam-jeeni/siren-jeeni - Serializer
 * Spring Hateoas Siren Message Converter - https://github.com/dschulten/hydra-java#sirenmessageconverter-from-v-020-beta5 - Serializer
+* Siren 4 JavaEE - https://github.com/sdaschner/siren4javaee - Serializer
 
 ## C&#35;
 * NHateoas - https://github.com/yury-sannikov/NHateoas - Serializer
