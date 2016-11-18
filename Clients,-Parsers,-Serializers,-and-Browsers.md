@@ -32,6 +32,7 @@
 ## PHP
 * Level3 Resource - https://github.com/level3php/resource - Parser / Serializer
 * Hyperspan - https://github.com/vlucas/hyperspan - Serializer
+* Siren - https://github.com/tomphp/siren-php - Parser / Serializer
 * SirenPHP - https://github.com/jefersondaniel/sirenphp - Serializer
 
 ## Ruby
