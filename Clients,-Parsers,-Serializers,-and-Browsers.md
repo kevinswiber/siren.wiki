@@ -5,7 +5,7 @@
 * Hyperdrive - https://github.com/the-hypermedia-project/Hyperdrive - Client
 
 ## Java
-* Siren4J - https://code.google.com/p/siren4j/ - Serializer
+* Siren4J - https://github.com/eserating/siren4j (old website https://code.google.com/p/siren4j/) - Serializer
 * HalBuilder Siren Extension - https://github.com/HalBuilder/halbuilder-siren - Parser / Serializer
 * SirenJeeni - https://github.com/adam-jeeni/siren-jeeni - Serializer
 * Spring Hateoas Siren Message Converter - https://github.com/dschulten/hydra-java#sirenmessageconverter-from-v-020-beta5 - Serializer
